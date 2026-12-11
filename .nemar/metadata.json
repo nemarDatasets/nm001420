@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Encoding of speech modes and loudness in ventral precentral gyrus",
+  "description": "Processed derivative BIDS-iEEG conversion of intracortical spike-band power recordings from two BrainGate2 clinical trial participants with four 64-channel Utah arrays (256 channels) in ventral precentral gyrus. Participants performed instructed-delay single-word speech across four loudness modes (mimed, whispered, normal, loud) and closed-loop sentence-loudness blocks. The data are 10 ms binned, normalized and smoothed spike-band power across 16 task blocks (about 3.08 hours).",
+  "methods_description": "Intracortical recordings were made with Utah microelectrode arrays in ventral precentral gyrus. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 10 ms binned spike-band power, which was normalized and smoothed. Each task block was packaged as a discontinuous BrainVision iEEG recording with trial boundaries and speech-mode cues in events files.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Aparna Srinivasan": {
       "orcid": "0009-0004-9854-6948",
@@ -31,6 +36,29 @@
     "David Brandman": {},
     "Sergey Stavisky": {}
   },
+  "keywords": [
+    {
+      "term": "intracortical electrophysiology"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "speech"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "precentral gyrus"
+    },
+    {
+      "term": "spike-band power"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.2547d7x5w",
@@ -58,49 +86,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Encoding of speech modes and loudness in ventral precentral gyrus",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "1.06 GB (33 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Processed intracortical electrophysiology dataset from two BrainGate2 clinical trial participants with four 64-channel Utah microelectrode arrays (256 channels) in ventral precentral gyrus. It contains 10 ms binned spike-band power recorded during instructed-delay single-word speech across four loudness modes (mime, whisper, normal, loud) and during closed-loop sentence loudness evaluation. Data from 16 task blocks (about 3.08 hours) are converted to BIDS iEEG with BrainVision format from an upstream Dryad release.",
-  "methods_description": "Utah microelectrode array recordings were high-pass filtered and converted to normalized, smoothed 10 ms binned spike-band power (100 Hz) trial epochs. Epochs were concatenated per task block into discontinuous BrainVision iEEG recordings, with trial boundaries and speech-mode cues in events files.",
-  "keywords": [
-    {
-      "term": "intracortical electrophysiology"
-    },
-    {
-      "term": "Utah array"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "speech"
-    },
-    {
-      "term": "loudness"
-    },
-    {
-      "term": "precentral gyrus"
-    },
-    {
-      "term": "spike-band power"
-    }
-  ],
-  "source_hash": "8ac59e6a690295511a59aba20c7b582b63f9703d1b9dbe6ec40e343d462759aa"
+  "source_hash": "707eed74eca2df0a89d3db431893544199b04f909ca48790e9dc35f6645c7461"
 }
