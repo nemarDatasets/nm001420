@@ -1,0 +1,19 @@
+{
+  "TaskName": "sentenceloudness",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "BinSizeMs": 10,
+      "Note": "10 ms binned, normalized, and smoothed spike-band power from 256 Utah-array electrodes as released on Dryad"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 128.52,
+  "RecordingType": "discontinuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 256,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

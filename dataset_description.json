@@ -1,0 +1,48 @@
+{
+  "Name": "Data from: Encoding of speech modes and loudness in ventral precentral gyrus",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Aparna Srinivasan",
+    "Maitreyee Wairagkar",
+    "Carrina Iacobacci",
+    "Xianda Hou",
+    "Nicholas Card",
+    "Brandon Jacques",
+    "Anna Pritchard",
+    "Payton Bechefsky",
+    "Leigh Hochberg",
+    "Nicholas AuYong",
+    "Chethan Pandarinath",
+    "David Brandman",
+    "Sergey Stavisky"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream Dryad Preprocessing",
+      "Description": "250 Hz high-pass filtering and binned spike-band power / threshold-crossing extraction"
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "BIDS-iEEG BrainVision conversion and NeuralReport QC"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.2547d7x5w",
+      "DOI": "10.5061/dryad.2547d7x5w",
+      "Version": "4"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.2547d7x5w",
+    "https://doi.org/10.1038/s41467-026-71284-4",
+    "https://doi.org/10.1101/2025.05.30.657105"
+  ],
+  "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "This research was conducted as part of the BrainGate2 clinical trial (ClinicalTrials.gov: NCT00912041). Permission for the trial was granted by the U.S. Food and Drug Administration under an Investigational Device Exemption (Caution: Investigational device. Limited by U.S. federal law to investigational use) and approved by the Institutional Review Boards at Mass General Brigham (protocol #2009P000505), University of California, Davis (protocol #1843264), and Emory University (protocol #00003070)."
+  ]
+}

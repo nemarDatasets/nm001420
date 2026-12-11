@@ -1,0 +1,34 @@
+{
+  "onset": {
+    "Description": "Trial segment start in concatenated discontinuous block recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial segment duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Attempted speech loudness mode",
+    "Levels": {
+      "MIME": "Attempted mimed (silent) speech",
+      "WHISPER": "Attempted whispered speech",
+      "NORMAL": "Attempted normal-loudness speech",
+      "LOUD": "Attempted loud speech",
+      "SENTENCE": "Sentence-loudness closed-loop evaluation trial"
+    }
+  },
+  "cue": {
+    "Description": "Verbatim cue prompt presented to participant"
+  },
+  "target_text": {
+    "Description": "Target word or sentence text"
+  },
+  "speech_onset_in_trial_sec": {
+    "Description": "Speech onset relative to trial start (derived from 30 kHz sample index, n/a if absent)",
+    "Units": "s"
+  },
+  "speech_offset_in_trial_sec": {
+    "Description": "Speech offset relative to trial start (derived from 30 kHz sample index, n/a if absent)",
+    "Units": "s"
+  }
+}
