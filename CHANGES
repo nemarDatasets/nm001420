@@ -1,2 +1,5 @@
+1.0.1  2026-12-11
+  - Track BrainVision .vhdr and .vmrk header files as regular Git per .gitattributes.
+
 1.0.0 2026-12-11
   - Initial BIDS-iEEG derivative conversion of all 16 blocks (3.0807 h at 100 Hz) from Dryad doi:10.5061/dryad.2547d7x5w (v4).
