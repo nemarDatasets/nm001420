@@ -1,0 +1,106 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Aparna Srinivasan": {
+      "orcid": "0009-0004-9854-6948",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Maitreyee Wairagkar": {
+      "orcid": "0000-0002-9546-2843"
+    },
+    "Carrina Iacobacci": {},
+    "Xianda Hou": {
+      "orcid": "0009-0002-2066-8561"
+    },
+    "Nicholas Card": {},
+    "Brandon Jacques": {},
+    "Anna Pritchard": {},
+    "Payton Bechefsky": {},
+    "Leigh Hochberg": {},
+    "Nicholas AuYong": {
+      "orcid": "0000-0002-7898-7832"
+    },
+    "Chethan Pandarinath": {},
+    "David Brandman": {},
+    "Sergey Stavisky": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.2547d7x5w",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-026-71284-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.05.30.657105",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001420",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001420",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Encoding of speech modes and loudness in ventral precentral gyrus",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "1.06 GB (33 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Processed intracortical electrophysiology dataset from two BrainGate2 clinical trial participants with four 64-channel Utah microelectrode arrays (256 channels) in ventral precentral gyrus. It contains 10 ms binned spike-band power recorded during instructed-delay single-word speech across four loudness modes (mime, whisper, normal, loud) and during closed-loop sentence loudness evaluation. Data from 16 task blocks (about 3.08 hours) are converted to BIDS iEEG with BrainVision format from an upstream Dryad release.",
+  "methods_description": "Utah microelectrode array recordings were high-pass filtered and converted to normalized, smoothed 10 ms binned spike-band power (100 Hz) trial epochs. Epochs were concatenated per task block into discontinuous BrainVision iEEG recordings, with trial boundaries and speech-mode cues in events files.",
+  "keywords": [
+    {
+      "term": "intracortical electrophysiology"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "speech"
+    },
+    {
+      "term": "loudness"
+    },
+    {
+      "term": "precentral gyrus"
+    },
+    {
+      "term": "spike-band power"
+    }
+  ],
+  "source_hash": "8ac59e6a690295511a59aba20c7b582b63f9703d1b9dbe6ec40e343d462759aa"
+}
