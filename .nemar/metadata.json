@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Encoding of speech modes and loudness in ventral precentral gyrus",
-  "description": "Processed derivative BIDS-iEEG conversion of intracortical spike-band power recordings from two BrainGate2 clinical trial participants with four 64-channel Utah arrays (256 channels) in ventral precentral gyrus. Participants performed instructed-delay single-word speech across four loudness modes (mimed, whispered, normal, loud) and closed-loop sentence-loudness blocks. The data are 10 ms binned, normalized and smoothed spike-band power across 16 task blocks (about 3.08 hours).",
-  "methods_description": "Intracortical recordings were made with Utah microelectrode arrays in ventral precentral gyrus. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 10 ms binned spike-band power, which was normalized and smoothed. Each task block was packaged as a discontinuous BrainVision iEEG recording with trial boundaries and speech-mode cues in events files.",
+  "description": "Processed intracortical electrophysiology (iEEG) recordings from two BrainGate2 clinical trial participants with four 64-channel Utah microelectrode arrays (256 channels) in ventral precentral gyrus. The data are 10 ms binned spike-band power recorded during instructed-delay single-word speech across four loudness modes (mime, whisper, normal, loud) and during closed-loop sentence-loudness blocks. This BIDS derivative converts 16 task blocks (about 3.08 hours) from the upstream Dryad release into discontinuous BrainVision recordings with trial and speech-mode events.",
+  "methods_description": "Recordings came from Utah microelectrode arrays in ventral precentral gyrus of two BrainGate2 participants. Upstream preprocessing applied 250 Hz high-pass filtering and extracted binned spike-band power at 10 ms resolution, which was normalized and smoothed. Each task block was packaged as a discontinuous BrainVision iEEG recording with trial boundaries and speech-mode cues in events files.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,7 +38,7 @@
   },
   "keywords": [
     {
-      "term": "intracortical electrophysiology"
+      "term": "intracortical recording"
     },
     {
       "term": "iEEG"
@@ -47,16 +47,21 @@
       "term": "speech"
     },
     {
-      "term": "brain-computer interface"
+      "term": "loudness"
     },
     {
       "term": "Utah array"
     },
     {
-      "term": "precentral gyrus"
+      "term": "brain-computer interface"
     },
     {
       "term": "spike-band power"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -73,7 +78,7 @@
     {
       "identifier": "10.1101/2025.05.30.657105",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001420",
@@ -101,7 +106,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "707eed74eca2df0a89d3db431893544199b04f909ca48790e9dc35f6645c7461"
+  "source_hash": "3c1301dc6ed94d651ec834a64f36882c026dccc547720f6a5c8bc66011d4a786"
 }
