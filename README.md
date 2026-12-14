@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001420-blue)](https://doi.org/10.82901/nemar.nm001420)
+
 # Data from: Encoding of speech modes and loudness in ventral precentral gyrus
 
 ## Overview
